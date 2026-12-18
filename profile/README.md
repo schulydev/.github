@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>The better alternative to Schulnetz</strong><br/>
+  <strong>An independent alternative to Schulnetz</strong><br/>
   <a href="https://schuly.dev">schuly.dev</a> · <a href="https://app.schuly.dev">app.schuly.dev</a> · <a href="https://docs.schuly.dev">docs.schuly.dev</a>
 </p>
 
